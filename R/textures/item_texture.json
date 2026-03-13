@@ -1,0 +1,114 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "garlic_clove": {
+      "textures": "textures/items/garlic_clove"
+    },
+    "garlic": {
+      "textures": "textures/items/garlic"
+    },
+    "vinegar": {
+      "textures": "textures/items/vinegar"
+    },
+    "calamari": {
+      "textures": "textures/items/calamari"
+    },
+    "chinese_cabbage": {
+      "textures": "textures/items/chinese_cabbage"
+    },
+    "chinese_cabbage_seeds": {
+      "textures": "textures/items/chinese_cabbage_seeds"
+    },
+    "chinese_cabbage_leaf": {
+      "textures": "textures/items/chinese_cabbage_leaf"
+    },
+    "eggplant": {
+      "textures": "textures/items/eggplant"
+    },
+    "eggplant_seeds": {
+      "textures": "textures/items/eggplant_seeds"
+    },
+    "garlic_chive": {
+      "textures": "textures/items/garlic_chive"
+    },
+    "garlic_chive_seeds": {
+      "textures": "textures/items/garlic_chive_seeds"
+    },
+    "fennel": {
+      "textures": "textures/items/fennel"
+    },
+    "fennel_seeds": {
+      "textures": "textures/items/fennel_seeds"
+    },
+    "greenonion": {
+      "textures": "textures/items/greenonion"
+    },
+    "pufferfish_boiled_dumpling": {
+      "textures": "textures/items/pufferfish_boiled_dumpling"
+    },
+    "pork_kelp_boiled_dumpling": {
+      "textures": "textures/items/pork_kelp_boiled_dumpling"
+    },
+    "beef_tomato_boiled_dumpling": {
+      "textures": "textures/items/beef_tomato_boiled_dumpling"
+    },
+    "eggplant_egg_boiled_dumpling": {
+      "textures": "textures/items/eggplant_egg_boiled_dumpling"
+    },
+    "mutton_boiled_dumpling": {
+      "textures": "textures/items/mutton_boiled_dumpling"
+    },
+    "tomato_egg_boiled_dumpling": {
+      "textures": "textures/items/tomato_egg_boiled_dumpling"
+    },
+    "cod_boiled_dumpling": {
+      "textures": "textures/items/cod_boiled_dumpling"
+    },
+    "rabbit_meat_boiled_dumpling": {
+      "textures": "textures/items/rabbit_meat_boiled_dumpling"
+    },
+    "pork_potato_boiled_dumpling": {
+      "textures": "textures/items/pork_potato_boiled_dumpling"
+    },
+    "mushroom_boiled_dumpling": {
+      "textures": "textures/items/mushroom_boiled_dumpling"
+    },
+    "fungus_boiled_dumpling": {
+      "textures": "textures/items/fungus_boiled_dumpling"
+    },
+    "dandelion_leaf_boiled_dumpling": {
+      "textures": "textures/items/dandelion_leaf_boiled_dumpling"
+    },
+    "calamari_boiled_dumpling": {
+      "textures": "textures/items/calamari_boiled_dumpling"
+    },
+    "chicken_mushroom_boiled_dumpling": {
+      "textures": "textures/items/chicken_mushroom_boiled_dumpling"
+    },
+    "pork_cabbage_boiled_dumpling": {
+      "textures": "textures/items/pork_cabbage_boiled_dumpling"
+    },
+    "salmon_boiled_dumpling": {
+      "textures": "textures/items/salmon_boiled_dumpling"
+    },
+    "pork_fennel_boiled_dumpling": {
+      "textures": "textures/items/pork_fennel_boiled_dumpling"
+    },
+    "garlic_chive_egg_boiled_dumpling": {
+      "textures": "textures/items/garlic_chive_egg_boiled_dumpling"
+    },
+    "dumpling_medley": {
+      "textures": "textures/items/dumpling_medley"
+    },
+    "pork_cabbage_wonton": {
+      "textures": "textures/items/pork_cabbage_wonton"
+    },
+    "pork_carrot_wonton": {
+      "textures": "textures/items/pork_carrot_wonton"
+    },
+    "pork_mushroom_wonton": {
+      "textures": "textures/items/pork_mushroom_wonton"
+    }
+  }
+}

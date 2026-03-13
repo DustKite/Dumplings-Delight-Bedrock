@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "dumplings_delight:eggplant_seeds"
+        },
+        "ingredients": [
+            {
+                "tag": "farmersdelight:is_eggplant"
+            }
+        ],
+        "result": {
+            "count": 1,
+            "item": "dumplings_delight:eggplant_seeds"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

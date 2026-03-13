@@ -1,0 +1,3 @@
+scriptevent farmersdelight:cutting_board_recipe { "ingredients": { "item": "dumplings_delight:garlic" }, "result": [{ "item": "dumplings_delight:garlic_clove", "count": 5 }], "tool": { "tag": "farmersdelight:is_knife" }, "is_block_type": false, "sound": "use.wood" }
+scriptevent farmersdelight:cutting_board_recipe { "ingredients": { "item": "dumplings_delight:chinese_cabbage" }, "result": [{ "item": "dumplings_delight:chinese_cabbage_leaf", "count": 3 }], "tool": { "tag": "farmersdelight:is_knife" }, "is_block_type": false, "sound": "use.wood" }
+scoreboard objectives remove farmersdelight_dumplings_delight_cutting_board

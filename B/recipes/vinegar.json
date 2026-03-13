@@ -1,0 +1,23 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "dumplings_delight:vinegar"
+        },
+        "ingredients": [
+            {
+                "tag": "farmersdelight:is_rice"
+            },
+            {
+                "item": "minecraft:potion"
+            }
+        ],
+        "result": {
+            "count": 1,
+            "item": "dumplings_delight:vinegar"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

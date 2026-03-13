@@ -1,0 +1,24 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "dumplings_delight:chinese_cabbage_crate"
+        },
+        "key": {
+            "#": {
+                "tag": "farmersdelight:is_chinese_cabbage"
+            }
+        },
+        "pattern": [
+            "###",
+            "###",
+            "###"
+        ],
+        "result": {
+            "item": "dumplings_delight:chinese_cabbage_crate"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

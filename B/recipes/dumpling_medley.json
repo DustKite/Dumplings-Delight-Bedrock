@@ -1,0 +1,36 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "dumplings_delight:dumpling_medley"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AAA",
+      "BCB",
+      "DED"
+    ],
+    "key": {
+      "A": {
+        "tag": "dumplings_delight:mid_food_level_dumpling"
+      },
+      "B": {
+        "tag": "dumplings_delight:low_food_level_dumpling"
+      },
+      "C": {
+        "item": "dumplings_delight:vinegar"
+      },
+      "D": {
+        "tag": "dumplings_delight:high_food_level_dumpling"
+      },
+      "E": {
+        "item": "minecraft:bowl"
+      }
+    },
+    "result": {
+      "item": "dumplings_delight:dumpling_medley"
+    }
+  }
+}

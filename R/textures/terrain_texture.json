@@ -1,0 +1,136 @@
+{
+    "texture_data": {
+        "fennel_crate_side": {
+            "textures": "textures/blocks/fennel_crate_side"
+        },
+        "fennel_crate_top": {
+            "textures": "textures/blocks/fennel_crate_top"
+        },
+        "chinese_cabbage_crate_side": {
+            "textures": "textures/blocks/chinese_cabbage_crate_side"
+        },
+        "chinese_cabbage_crate_top": {
+            "textures": "textures/blocks/chinese_cabbage_crate_top"
+        },
+        "garlic_crate_side": {
+            "textures": "textures/blocks/garlic_crate_side"
+        },
+        "garlic_crate_top": {
+            "textures": "textures/blocks/garlic_crate_top"
+        },
+        "greenonion_crate_side": {
+            "textures": "textures/blocks/greenonion_crate_side"
+        },
+        "greenonion_crate_top": {
+            "textures": "textures/blocks/greenonion_crate_top"
+        },
+        "eggplant_crate_side": {
+            "textures": "textures/blocks/eggplant_crate_side"
+        },
+        "eggplant_crate_top": {
+            "textures": "textures/blocks/eggplant_crate_top"
+        },
+        "garlic_chive_crate_side": {
+            "textures": "textures/blocks/garlic_chive_crate_side"
+        },
+        "garlic_chive_crate_top": {
+            "textures": "textures/blocks/garlic_chive_crate_top"
+        },
+        "fennel_stage0": {
+            "textures": "textures/blocks/fennel_stage0"
+        },
+        "fennel_stage1": {
+            "textures": "textures/blocks/fennel_stage1"
+        },
+        "fennel_stage2": {
+            "textures": "textures/blocks/fennel_stage2"
+        },
+        "fennel_stage3": {
+            "textures": "textures/blocks/fennel_stage3"
+        },
+        "chinese_cabbage_stage0": {
+            "textures": "textures/blocks/chinese_cabbage_stage0"
+        },
+        "chinese_cabbage_stage1": {
+            "textures": "textures/blocks/chinese_cabbage_stage1"
+        },
+        "chinese_cabbage_stage2": {
+            "textures": "textures/blocks/chinese_cabbage_stage2"
+        },
+        "chinese_cabbage_stage3": {
+            "textures": "textures/blocks/chinese_cabbage_stage3"
+        },
+        "chinese_cabbage_stage4": {
+            "textures": "textures/blocks/chinese_cabbage_stage4"
+        },
+        "chinese_cabbage_stage5": {
+            "textures": "textures/blocks/chinese_cabbage_stage5"
+        },
+        "chinese_cabbage_stage6": {
+            "textures": "textures/blocks/chinese_cabbage_stage6"
+        },
+        "chinese_cabbage_stage7": {
+            "textures": "textures/blocks/chinese_cabbage_stage7"
+        },
+        "garlic_stage0": {
+            "textures": "textures/blocks/garlic_stage0"
+        },
+        "garlic_stage1": {
+            "textures": "textures/blocks/garlic_stage1"
+        },
+        "garlic_stage2": {
+            "textures": "textures/blocks/garlic_stage2"
+        },
+        "garlic_stage3": {
+            "textures": "textures/blocks/garlic_stage3"
+        },
+        "greenonion_stage0": {
+            "textures": "textures/blocks/greenonion_stage0"
+        },
+        "greenonion_stage1": {
+            "textures": "textures/blocks/greenonion_stage1"
+        },
+        "greenonion_stage2": {
+            "textures": "textures/blocks/greenonion_stage2"
+        },
+        "greenonion_stage3": {
+            "textures": "textures/blocks/greenonion_stage3"
+        },
+        "eggplant_stage0": {
+            "textures": "textures/blocks/eggplant_stage0"
+        },
+        "eggplant_stage1": {
+            "textures": "textures/blocks/eggplant_stage1"
+        },
+        "eggplant_stage2": {
+            "textures": "textures/blocks/eggplant_stage2"
+        },
+        "eggplant_stage3": {
+            "textures": "textures/blocks/eggplant_stage3"
+        },
+        "eggplant_stage4": {
+            "textures": "textures/blocks/eggplant_stage4"
+        },
+        "garlic_chive_stage0": {
+            "textures": "textures/blocks/garlic_chive_stage0"
+        },
+        "garlic_chive_stage1": {
+            "textures": "textures/blocks/garlic_chive_stage1"
+        },
+        "garlic_chive_stage2": {
+            "textures": "textures/blocks/garlic_chive_stage2"
+        },
+        "garlic_chive_stage3": {
+            "textures": "textures/blocks/garlic_chive_stage3"
+        },
+        "dumpling": {
+            "textures": "textures/blocks/dumpling"
+        },
+        "plate": {
+            "textures": "textures/blocks/plate"
+        },
+        "plate_vinegar": {
+            "textures": "textures/blocks/plate_vinegar"
+        }
+    }
+}

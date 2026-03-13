@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "dumplings_delight:eggplant"
+        },
+        "ingredients": [
+            {
+                "item": "dumplings_delight:eggplant_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "item": "dumplings_delight:eggplant"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

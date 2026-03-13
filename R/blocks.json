@@ -1,0 +1,46 @@
+{
+  "dumplings_delight:eggplant_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:chinese_cabbage_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:fennel_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:garlic_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:garlic_chive_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:greenonion_block": {
+    "sound": "grass"
+  },
+  "dumplings_delight:dumpling_medley": {
+    "sound": "cloth"
+  },
+  "dumplings_delight:fennel_crate": {
+    "sound": "wood"
+  },
+  "dumplings_delight:chinese_cabbage_crate": {
+    "sound": "wood"
+  },
+  "dumplings_delight:garlic_crate": {
+    "sound": "wood"
+  },
+  "dumplings_delight:greenonion_crate": {
+    "sound": "wood"
+  },
+  "dumplings_delight:eggplant_crate": {
+    "sound": "wood"
+  },
+  "dumplings_delight:garlic_chive_crate": {
+    "sound": "wood"
+  },
+  "format_version": [
+    1,
+    1,
+    0
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:food": {
+        "can_always_eat": false,
+        "nutrition": 3,
+        "saturation_modifier": 0.2
+      },
+      "minecraft:tags": {
+        "tags": [
+          "farmersdelight:is_chinese_cabbage"
+        ]
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.6,
+        "movement_modifier": 0.4
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "chinese_cabbage"
+        }
+      },
+      "minecraft:compostable": {
+        "composting_chance": 65
+      },
+      "efm:realistic_food": {
+        "expire_time": 15
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:chinese_cabbage",
+      "menu_category": {
+        "category": "nature",
+        "group": "farmersdelight:itemGroup.name.crop"
+      }
+    }
+  }
+}

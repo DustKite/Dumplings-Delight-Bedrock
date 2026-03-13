@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:block_placer": {
+        "block": "dumplings_delight:garlic_chive_block",
+        "use_on": [
+          "minecraft:farmland",
+          "farmersdelight:rich_soil_farmland"
+        ]
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "garlic_chive_seeds"
+        }
+      },
+      "farmersdelight:seed": "dumplings_delight:garlic_chive_block",
+      "minecraft:compostable": {
+        "composting_chance": 35
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:garlic_chive_seeds",
+      "menu_category": {
+        "category": "nature",
+        "group": "farmersdelight:itemGroup.name.seed"
+      }
+    }
+  }
+}

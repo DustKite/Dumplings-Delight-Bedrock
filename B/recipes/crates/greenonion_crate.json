@@ -1,0 +1,24 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "dumplings_delight:greenonion_crate"
+        },
+        "key": {
+            "#": {
+                "tag": "farmersdelight:is_greenonion"
+            }
+        },
+        "pattern": [
+            "###",
+            "###",
+            "###"
+        ],
+        "result": {
+            "item": "dumplings_delight:greenonion_crate"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

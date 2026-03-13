@@ -1,0 +1,62 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "pack.description",
+    "name": "pack.name",
+    "uuid": "4cc3cf10-16e1-426c-bbb0-4e7484ff9fd9",
+    "version": [
+      5,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "de6826da-8022-4d49-9d48-aaed18a0667b",
+      "version": [
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "description": "Script",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "0ae6df0c-c0e7-4999-bcf7-bc4ce1da31cb",
+      "version": [
+        5,
+        0,
+        2
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Dust_Kite"
+    ],
+    "license": "GPLv3",
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "7031da0a-5fc6-47cc-b6f6-dbda72457ecf",
+      "version": [
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ]
+}

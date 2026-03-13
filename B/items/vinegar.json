@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "vinegar"
+        }
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:vinegar",
+      "menu_category": {
+        "category": "items"
+      }
+    }
+  }
+}

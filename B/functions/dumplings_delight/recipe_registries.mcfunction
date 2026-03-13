@@ -1,0 +1,1 @@
+scoreboard objectives add farmersdelight_dumplings_delight_cutting_board dummy

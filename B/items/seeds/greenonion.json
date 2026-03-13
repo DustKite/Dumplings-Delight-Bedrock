@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:block_placer": {
+        "block": "dumplings_delight:greenonion_block",
+        "use_on": [
+          "minecraft:farmland",
+          "farmersdelight:rich_soil_farmland"
+        ]
+      },
+      "minecraft:food": {
+        "can_always_eat": false,
+        "nutrition": 1,
+        "saturation_modifier": 0.2
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.6,
+        "movement_modifier": 0.4
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "greenonion"
+        }
+      },
+      "farmersdelight:seed": "dumplings_delight:greenonion_block",
+      "minecraft:tags": {
+        "tags": [
+          "farmersdelight:is_greenonion"
+        ]
+      },
+      "minecraft:compostable": {
+        "composting_chance": 35
+      },
+      "efm:realistic_food": {
+        "expire_time": 15
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:greenonion",
+      "menu_category": {
+        "category": "nature",
+        "group": "farmersdelight:itemGroup.name.seed"
+      }
+    }
+  }
+}

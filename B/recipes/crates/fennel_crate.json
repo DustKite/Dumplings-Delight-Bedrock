@@ -1,0 +1,24 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "dumplings_delight:fennel_crate"
+        },
+        "key": {
+            "#": {
+                "tag": "farmersdelight:is_fennel"
+            }
+        },
+        "pattern": [
+            "###",
+            "###",
+            "###"
+        ],
+        "result": {
+            "item": "dumplings_delight:fennel_crate"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

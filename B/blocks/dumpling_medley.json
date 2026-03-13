@@ -1,0 +1,201 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:block": {
+        "description": {
+            "identifier": "dumplings_delight:dumpling_medley",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "dumplings_delight:food_block_stage": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                ]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ],
+                    "y_rotation_offset": 0.0
+                }
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/dumplings_delight/dumpling_medley.json",
+                    "minecraft:geometry": "geometry.dumpling_medley_stage7"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 1",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage6"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 2",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage5"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 3",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage4"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 4",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage3"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 5",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage2"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 6",
+                "components": {
+                    "minecraft:geometry": "geometry.dumpling_medley_stage1"
+                }
+            },
+            {
+                "condition": "query.block_state('dumplings_delight:food_block_stage') == 7",
+                "components": {
+                    "minecraft:loot": "loot_tables/dumplings_delight/bowl.json",
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "dumpling"
+                        },
+                        "tray_bottom": {
+                            "texture": "tray_bottom"
+                        },
+                        "plate": {
+                            "texture": "plate"
+                        },
+                        "tray_top": {
+                            "texture": "tray_top"
+                        }
+                    },
+                    "minecraft:geometry": "geometry.dumpling_medley_leftover"
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            }
+        ],
+        "components": {
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": "geometry.dumpling_medley_stage7",
+            "minecraft:redstone_conductivity": {
+                "allows_wire_to_step_down": false
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.5
+            },
+            "minecraft:light_dampening": 0,
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.5
+            },
+            "dumplings_delight:dumpling_medley": {},
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "dumpling"
+                },
+                "tray_bottom": {
+                    "texture": "tray_bottom"
+                },
+                "plate": {
+                    "texture": "plate_vinegar"
+                },
+                "tray_top": {
+                    "texture": "tray_top"
+                }
+            },
+            "minecraft:loot": "loot_tables/dumplings_delight/empty.json",
+            "minecraft:collision_box": {
+                "origin": [
+                    -7.0,
+                    0.0,
+                    -7.0
+                ],
+                "size": [
+                    14.0,
+                    3.62,
+                    14.0
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -7.0,
+                    0.0,
+                    -7.0
+                ],
+                "size": [
+                    14.0,
+                    3.62,
+                    14.0
+                ]
+            }
+        }
+    }
+}

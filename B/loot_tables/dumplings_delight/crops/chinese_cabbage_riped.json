@@ -1,0 +1,22 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "dumplings_delight:chinese_cabbage"
+                }
+            ]
+        },
+        {
+            "rolls": 2,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "dumplings_delight:chinese_cabbage_seeds"
+                }
+            ]
+        }
+    ]
+}

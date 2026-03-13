@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "dumplings_delight:chinese_cabbage"
+        },
+        "ingredients": [
+            {
+                "item": "dumplings_delight:chinese_cabbage_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "item": "dumplings_delight:chinese_cabbage"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

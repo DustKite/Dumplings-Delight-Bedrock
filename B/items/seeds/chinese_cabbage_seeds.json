@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:block_placer": {
+        "block": "dumplings_delight:chinese_cabbage_block",
+        "use_on": [
+          "minecraft:farmland",
+          "farmersdelight:rich_soil_farmland"
+        ]
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "chinese_cabbage_seeds"
+        }
+      },
+      "farmersdelight:seed": "dumplings_delight:chinese_cabbage_block",
+      "minecraft:compostable": {
+        "composting_chance": 35
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:chinese_cabbage_seeds",
+      "menu_category": {
+        "category": "nature",
+        "group": "farmersdelight:itemGroup.name.seed"
+      }
+    }
+  }
+}

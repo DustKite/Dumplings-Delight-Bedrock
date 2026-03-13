@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "dumplings_delight:greenonion"
+        },
+        "ingredients": [
+            {
+                "item": "dumplings_delight:greenonion_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "item": "dumplings_delight:greenonion"
+        },
+        "tags": [
+            "crafting_table"
+        ]
+    }
+}

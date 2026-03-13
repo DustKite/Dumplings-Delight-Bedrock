@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "components": {
+      "minecraft:food": {
+        "can_always_eat": false,
+        "nutrition": 5,
+        "saturation_modifier": 0.7
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "garlic_chive_egg_boiled_dumpling"
+        }
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.6,
+        "movement_modifier": 0.4
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:tags": {
+        "tags": [
+          "dumplings_delight:low_food_level_dumpling",
+          "dumplings_delight:mid_food_level_dumpling",
+          "dumplings_delight:dumpling"
+        ]
+      },
+      "efm:realistic_food": {
+        "expire_time": 2
+      }
+    },
+    "description": {
+      "identifier": "dumplings_delight:garlic_chive_egg_boiled_dumpling",
+      "menu_category": {
+        "category": "equipment",
+        "group": "farmersdelight:itemGroup.name.miscFood"
+      }
+    }
+  }
+}

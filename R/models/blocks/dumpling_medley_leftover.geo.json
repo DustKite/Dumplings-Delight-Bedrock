@@ -1,0 +1,191 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.dumpling_medley_leftover",
+				"texture_width": 8,
+				"texture_height": 8,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [
+					0,
+					0.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [
+						8,
+						0,
+						-8
+					],
+					"cubes": [
+						{
+							"origin": [
+								-7,
+								0,
+								-7
+							],
+							"size": [
+								14,
+								2,
+								14
+							],
+							"uv": {
+								"north": {
+									"uv": [
+										0.5,
+										5.5
+									],
+									"uv_size": [
+										7,
+										1
+									],
+									"material_instance": "tray_bottom"
+								},
+								"east": {
+									"uv": [
+										0.5,
+										5.5
+									],
+									"uv_size": [
+										7,
+										1
+									],
+									"material_instance": "tray_bottom"
+								},
+								"south": {
+									"uv": [
+										0.5,
+										5.5
+									],
+									"uv_size": [
+										7,
+										1
+									],
+									"material_instance": "tray_bottom"
+								},
+								"west": {
+									"uv": [
+										0.5,
+										5.5
+									],
+									"uv_size": [
+										7,
+										1
+									],
+									"material_instance": "tray_bottom"
+								},
+								"up": {
+									"uv": [
+										7.5,
+										7.5
+									],
+									"uv_size": [
+										-7,
+										-7
+									],
+									"material_instance": "tray_top"
+								},
+								"down": {
+									"uv": [
+										7.5,
+										7.5
+									],
+									"uv_size": [
+										-7,
+										-7
+									],
+									"material_instance": "tray_bottom"
+								}
+							}
+						},
+						{
+							"origin": [
+								-5.7,
+								2,
+								0.2
+							],
+							"size": [
+								3.5,
+								0.5,
+								3.5
+							],
+							"uv": {
+								"north": {
+									"uv": [
+										4,
+										0
+									],
+									"uv_size": [
+										3.5,
+										0.5
+									],
+									"material_instance": "plate"
+								},
+								"east": {
+									"uv": [
+										4,
+										1
+									],
+									"uv_size": [
+										3.5,
+										0.5
+									],
+									"material_instance": "plate"
+								},
+								"south": {
+									"uv": [
+										4,
+										2
+									],
+									"uv_size": [
+										3.5,
+										0.5
+									],
+									"material_instance": "plate"
+								},
+								"west": {
+									"uv": [
+										4,
+										3
+									],
+									"uv_size": [
+										3.5,
+										0.5
+									],
+									"material_instance": "plate"
+								},
+								"up": {
+									"uv": [
+										0,
+										0
+									],
+									"uv_size": [
+										3.5,
+										3.5
+									],
+									"material_instance": "plate"
+								},
+								"down": {
+									"uv": [
+										0,
+										7.5
+									],
+									"uv_size": [
+										3.5,
+										-3.5
+									],
+									"material_instance": "plate"
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}
